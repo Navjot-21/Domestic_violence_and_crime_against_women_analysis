@@ -1,0 +1,58 @@
+0,1,2,3,4,5,6,7,8
+,,,Final Report,,,,Charge Sheets Submitted,
+,,Cases True but,,,,Cases,,
+,,,,,Total,,Cases Charge,
+,,Insufficient,Cases Abated,,,ChargeSheeted,,Cases Charge
+SL,State/UT,,,,(Col.10+Col.11,,sheeted Out of,
+,,Evidence or,during,,,Out of cases,,sheeted
+,,,,,+Col.12+Col13+,,Cases during,
+,,Untraced or No,Investigation,,,From Prev.,,(Col.16+Col.17)
+,,,,,Col.14),,the year,
+,,Clue,,,,,,
+,,,,,,Year,,
+[1],[2],[13],[14],,[15],[16],[17],[18]
+STATES:,,,,,,,,
+1,Andhra Pradesh,158,,30,1055,7373,13807,21180
+2,Arunachal Pradesh,30,,0,102,68,187,255
+3,Assam,4177,,3,5954,3419,7773,11192
+4,Bihar,394,,0,5632,8021,9349,17370
+5,Chhattisgarh,48,,38,1823,542,5389,5931
+6,Goa,22,,1,71,46,158,204
+7,Gujarat,338,,12,848,438,6417,6855
+8,Haryana,348,,0,7065,1842,7145,8987
+9,Himachal Pradesh,14,,28,427,201,945,1146
+10,Jharkhand,1127,,12,1701,2809,3544,6353
+11,Karnataka,241,,7,3560,4997,11891,16888
+12,Kerala,350,,0,987,2746,12088,14834
+13,Madhya Pradesh,207,,131,5849,1555,23786,25341
+14,Maharashtra,777,,48,8741,12542,24874,37416
+15,Manipur,38,,0,38,50,37,87
+16,Meghalaya,129,,2,146,141,300,441
+17,Mizoram,2,,0,4,1,180,181
+18,Nagaland,11,,0,12,5,34,39
+19,Odisha,1710,,0,6622,3435,14808,18243
+20,Punjab,233,,2,1576,2491,1915,4406
+21,Rajasthan,123,,10,20112,1721,21546,23267
+22,Sikkim,28,,0,28,12,86,98
+23,Tamil Nadu,301,,22,714,3052,4566,7618
+24,Telangana,229,,21,2641,4712,15179,19891
+25,Tripura,17,,0,83,109,609,718
+26,Uttar Pradesh,12634,,0,15787,6813,46509,53322
+27,Uttarakhand,1057,,0,1112,653,2115,2768
+28,West Bengal,799,,0,2091,5893,26334,32227
+,TOTAL STATE(S),25542,,367,94781,75687,261571,337258
+UNION TERRITORIES:,,,,,,,,
+29,A&N Islands,7,,0,15,4,178,182
+30,Chandigarh,9,,0,145,150,102,252
+,D&N Haveli and,,,,,,,
+31,,1,,1,35,14,71,85
+,Daman & Diu,,,,,,,
+32,Delhi,634,,5,4472,5689,4691,10380
+33,Jammu & Kashmir,48,,0,1099,445,2129,2574
+34,Ladakh,1,,0,3,1,10,11
+35,Lakshadweep,2,,0,4,11,6,17
+36,Puducherry,0,,0,13,39,139,178
+,TOTAL UT(S),702,,6,5786,6353,7326,13679
+,TOTAL ALL INDIA,26244,,373,100567,82040,268897,350937
+● As per data provided by States/UTs,,,,,,,,TABLE 3A.6 Page 3 of 4
+● States/UTs may not be compared purely on the basis of crime figures,,,,,,,,
